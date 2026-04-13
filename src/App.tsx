@@ -67,7 +67,7 @@ function App() {
                 </div>
               </div>
 
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div className="grid gap-4">
                 <div className="rounded-[1.5rem] border border-stone-900/10 bg-white/75 p-5">
                   <p className="text-xs tracking-[0.22em] text-stone-500 uppercase">
                     What I do
